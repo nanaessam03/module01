@@ -1,0 +1,56 @@
+# Exercise 01 – The Inbox
+
+## Email 1 – Reply to Helena Brandt
+
+**To:** Helena Brandt  
+**Subject:** AUBE Launch – Project Update and Quantities
+
+Dear Helena,
+
+Thank you for your message. I understand your concerns, and I want to reassure you that we are working closely with the team to keep the launch on track.
+
+We will proceed with the matt brass finish. Sofia is preparing the updated design renders, expected within 5 days, and Thomas is preparing the three matt brass prototypes, expected within 9 days.
+
+Regarding quantities, we can confirm 1,500 lamps for the launch. Producing 2,000 units within the current schedule is not feasible. However, we can offer a practical solution: 300 additional lamps could be delivered separately one week after the launch, subject to your approval.
+
+Santraginus Glass has confirmed that the 1,500 glass globes will arrive at our Light City site in 3 weeks. The production schedule is tight, and we will monitor the next steps carefully.
+
+We are also coordinating the updated packaging with the new Bazar Betelgeuse logo. We will send the revised files to you for approval before printing.
+
+I would be happy to arrange a call within the next few days to discuss the quantities and any remaining concerns.
+
+Best regards,  
+Project Manager
+
+---
+
+## Email 2 – Status Update to Marek Nowak
+
+**To:** Marek Nowak  
+**Subject:** AUBE Launch – Status Update
+
+The project is proceeding with matt brass; renders are due in 5 days and prototypes in 9 days.  
+The 1,500 glass globes are expected in 3 weeks, leaving a tight production and delivery schedule.  
+Producing 2,000 lamps for launch is not feasible; 300 additional lamps could be delivered one week later.  
+The new logo requires packaging updates and Helena's approval before printing.  
+I recommend confirming 1,500 lamps for launch and monitoring production and logistics closely.
+
+---
+
+## Email 3 – Reply to Sofia Reyes
+
+**To:** Sofia Reyes  
+**Subject:** AUBE – Matt Brass Renders and Updated Packaging
+
+Hi Sofia,
+
+Please update the AUBE packaging files to include the new Bazar Betelgeuse logo, following the updated guidelines provided by Helena. The new logo is scheduled to be introduced within 12 days, so please confirm that the updated packaging files can be completed before then.
+
+We must send the final files to Helena for approval before proceeding with printing.
+
+Could you also confirm that the matt brass design renders will be ready within 5 days, as planned?
+
+Please let me know if you need any additional information.
+
+Best regards,  
+Project Manager
