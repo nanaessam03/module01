@@ -1,0 +1,16 @@
+# Active Actions – Bazar Betelgeuse / AUBE Launch
+
+| Action | Owner | Deadline |
+|---|---|---|
+| Complete the matt brass design renders | Sofia Reyes | Within 5 days |
+| Prepare three matt brass prototypes | Thomas Petit | Within 9 days |
+| Confirm the exact glass globe quantity to Aiko | Project Manager | Within 6 days |
+| Deliver 1,500 glass globes to the Light City site | Santraginus Glass (Kofi Mensah) | In 3 weeks |
+| Book transport for the confirmed glass quantity | Aiko Nguyen | Within 6 days, after quantity confirmation |
+| Call Helena to discuss the launch quantity and address her concerns | Project Manager | Within the next few days |
+| Confirm 1,500 lamps for the launch with Helena | Project Manager | Within the next few days |
+| Clarify the packaging file deadline and approval process with Helena and Sofia | Project Manager | As soon as possible |
+| Update the AUBE packaging files with the new Bazar Betelgeuse logo | Sofia Reyes | Within 12 days |
+| Submit the updated packaging files to Helena for approval before printing | Project Manager | Before printing |
+| Approve the updated packaging files | Helena Brandt | Before printing |
+| Prepare and send the AUBE status update to Marek | Project Manager | Before the management committee meeting in 3
