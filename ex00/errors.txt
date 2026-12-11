@@ -1,0 +1,46 @@
+# Exercise 00 – The Trap
+## Identifying Three Errors in the AI Answer
+
+### Mistake 1: Young Traveller Grant (§2)
+
+**What the AI says:**
+
+The AI claims that the Young Traveller Grant is available to anyone under 35 working in the private sector.
+
+**What the official portal says:**
+
+According to Section 2, applicants must be under 30 and enrolled in vocational training or have an ongoing apprenticeship. They must also rent accommodation near their training centre or host company.
+
+**How I found out:**
+
+I compared the AI's description with Section 2 of the official Galactic Union Benefits Portal. The AI gave the wrong age limit and omitted the training and accommodation requirements.
+
+### Mistake 2: Large Family Bonus (§3)
+
+**What the AI says:**
+
+The AI claims that a family with two dependent children can qualify for the Large Family Bonus.
+
+**What the official portal says:**
+
+According to Section 3, the family must have at least three dependent children. The youngest child must be under two years old or expected. The application must also be submitted within six months of the move, and income conditions apply.
+
+**How I found out:**
+
+I checked Section 3 of the official portal and found that the minimum is three dependent children, not two. The AI also omitted other eligibility conditions.
+
+### Mistake 3: Family Mobility Tax Credit
+
+**What the AI says:**
+
+The AI describes a Family Mobility Tax Credit covering 25% of moving costs, up to €2,000, claimed using tax form box 7MF.
+
+**What the official portal says:**
+
+The official portal does not mention this tax credit, percentage, payment limit, or tax form. It explicitly states: "No other moving benefit is currently offered by the organisations of the Galactic Union."
+
+Section 4 describes a different benefit called the Towel Grant, which provides €800 and a starter kit or towel, subject to its eligibility conditions.
+
+**How I found out:**
+
+I checked the official portal and could not find the claimed tax credit, percentage, payment limit, or tax form reference. The AI included a benefit and claiming instructions that are not supported by the official portal.
